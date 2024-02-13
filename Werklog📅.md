@@ -1,6 +1,6 @@
 > Week 1 kan je [hier](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/%F0%9F%92%AAWerklog#week-1) Vinden
 # 🐌Week 2
-##📅12-02-24
+## 📅12-02-24
 Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we werken aan een squad page. 
 
 ### Wat heb je allemaal gedaan vandaag?
