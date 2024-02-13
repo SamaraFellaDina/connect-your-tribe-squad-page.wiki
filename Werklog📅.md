@@ -37,7 +37,6 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 * Beginnen met coderen
 * Kijken naar het idee van ryan en daarover praten
 
-### Wat heb je in de wiki geschreven?
 
 
 
