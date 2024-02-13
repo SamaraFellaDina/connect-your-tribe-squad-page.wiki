@@ -28,11 +28,13 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 ### Wat heb je allemaal gedaan vandaag?
 * Besproken met groepje wat er moet gebeuren
 * Projectboard georganiseerd
+* Onderzoek gedaan naar Hyves en filter en sorteersystemen
 
 #### Wiki 
 * Bij [ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F) geschreven over [Figma schetsen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#figma)
 * Geschreven over hoe ik het [projectboard](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F#project-board-aanmaken) heb georganiseerd.
 * [Schetsen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#idee-schetsen) die ik gisteren heb gemaakt in [ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F) gezet.
+* Geschreven over wat ik wil maken in [Analyseren](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/1.-Analyse%F0%9F%94%8E#wat-wil-je-maken)
 
 ### Wat wil je morgen allemaal doen?
 * Teamcanvas afronden
