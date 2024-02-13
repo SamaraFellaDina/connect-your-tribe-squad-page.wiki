@@ -1,1 +1,21 @@
-d
+> Week 1 kan je [hier](https://github.com/SamaraFellaDina/connect-your-tribe-profile-card/wiki/%F0%9F%92%AAWerklog#week-1) Vinden
+# 🐌Week 2
+##📅12-02-24
+Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we werken aan een squad page. 
+
+### Wat heb je allemaal gedaan vandaag?
+Naar de briefing geluisterd
+Een teamcanvas gemaakt
+Schetsen gemaakt voor het realiseren van een idee
+Verschillende waardes bedacht
+  * Wij hebben gekeken naar een exacte en ambigue waardes, hiervoor hebben wij voorbeelden gegeven
+    * Voor een exacte waarde moet je aan de volgende waardes denken
+        * Nummeriek
+        * Alfabetisch 
+        * Geografisch
+        * Chronologisch
+    * Voor een ambigue waarde moet je aan de volgende waardes denken
+
+      
+
+
