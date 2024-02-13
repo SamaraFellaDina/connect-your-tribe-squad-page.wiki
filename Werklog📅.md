@@ -7,6 +7,7 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 * Naar de briefing geluisterd
 * Een teamcanvas gemaakt
 * Schetsen gemaakt voor het realiseren van een idee
+* Project board aangemaakt
 * Verschillende waardes bedacht
   * Wij hebben gekeken naar een exacte en ambigue waardes, hiervoor hebben wij voorbeelden gegeven
     * Voor een exacte waarde moet je aan de volgende waardes denken
@@ -22,6 +23,18 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
         * Social profiels als Linkedin en Instagram
         * Spotify nummers
         * Woonplaats
+
+## 📅13-02-24
+### Wat heb je allemaal gedaan vandaag?
+### Wat wil je morgen allemaal doen?
+* Teamcanvas afronden
+* Ontwerp afronden van idee 
+* Beginnen met coderen
+* Kijken naar het idee van ryan en daarover praten
+
+### Wat heb je in de wiki geschreven?
+
+
 
         
 
