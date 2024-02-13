@@ -15,6 +15,10 @@ Verschillende waardes bedacht
         * Geografisch
         * Chronologisch
     * Voor een ambigue waarde moet je aan de volgende waardes denken
+        * Draagt koptelefoon
+        * Heeft een huisdier
+        
+
 
       
 
