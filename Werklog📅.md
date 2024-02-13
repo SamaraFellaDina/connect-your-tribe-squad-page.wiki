@@ -30,7 +30,8 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 * Projectboard georganiseerd
 
 #### Wiki 
-* Bij ontwerpen geschreven over [Figma schetsen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#figma)
+* Bij [ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F) geschreven over [Figma schetsen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#figma)
+* Geschreven over hoe ik het [projectboard](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/3.-Bouwen%F0%9F%9B%A0%EF%B8%8F#project-board-aanmaken) heb georganiseerd.
 ### Wat wil je morgen allemaal doen?
 * Teamcanvas afronden
 * Ontwerp afronden van idee 
