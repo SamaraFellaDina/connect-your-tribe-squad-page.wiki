@@ -29,6 +29,7 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 * Besproken met groepje wat er moet gebeuren
 * Projectboard georganiseerd
 * Onderzoek gedaan naar Hyves en filter en sorteersystemen
+* [Eerste schets](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#eerste-schets) gemaakt in Figma
 
 #### Wiki 
 * Bij [ontwerpen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F) geschreven over [Figma schetsen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#figma)
