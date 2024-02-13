@@ -4,7 +4,7 @@
 Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we werken aan een squad page. 
 
 ### Wat heb je allemaal gedaan vandaag?
-Naar de briefing geluisterd
+* Naar de briefing geluisterd
 * Een teamcanvas gemaakt
 * Schetsen gemaakt voor het realiseren van een idee
 * Verschillende waardes bedacht
