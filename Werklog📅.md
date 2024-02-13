@@ -26,6 +26,11 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 
 ## 📅13-02-24
 ### Wat heb je allemaal gedaan vandaag?
+* Besproken met groepje wat er moet gebeuren
+* Projectboard georganiseerd
+
+#### Wiki 
+* Bij ontwerpen geschreven over [Figma schetsen](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/2.-Ontwerpen%E2%9C%8F%EF%B8%8F#figma)
 ### Wat wil je morgen allemaal doen?
 * Teamcanvas afronden
 * Ontwerp afronden van idee 
