@@ -11,7 +11,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 ## Navigeer door deze Repository heen.
 * [Code]()
 * [Issues]()
-* [Project board](https://github.com/users/SamaraFellaDina/projects/7)
+* [Project board💪](https://github.com/users/SamaraFellaDina/projects/7)
 
 ## DOD
 - [ ] Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
