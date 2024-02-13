@@ -5,9 +5,9 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 
 ### Wat heb je allemaal gedaan vandaag?
 Naar de briefing geluisterd
-Een teamcanvas gemaakt
-Schetsen gemaakt voor het realiseren van een idee
-Verschillende waardes bedacht
+* Een teamcanvas gemaakt
+* Schetsen gemaakt voor het realiseren van een idee
+* Verschillende waardes bedacht
   * Wij hebben gekeken naar een exacte en ambigue waardes, hiervoor hebben wij voorbeelden gegeven
     * Voor een exacte waarde moet je aan de volgende waardes denken
         * Nummeriek
@@ -17,6 +17,12 @@ Verschillende waardes bedacht
     * Voor een ambigue waarde moet je aan de volgende waardes denken
         * Draagt koptelefoon
         * Heeft een huisdier
+    * Uiteindelijk hebben wij verschillende waardes bedacht die wij willen meenemen in de custom json in [whois.fdnd.nl](https://whois.fdnd.nl/admin/). 
+        * Leeftijd
+        * Social profiels als Linkedin en Instagram
+        * Spotify nummers
+        * Woonplaats
+
         
 
 
