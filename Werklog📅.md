@@ -44,6 +44,11 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 * Kijken naar het idee van ryan en daarover praten
 
 
+## 📅14-02-24
+> Oee valentijnsdag
+> ![](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGxmZ3lzZ21xeTNlMzgyd3VoMzlydmE0MW05Z2N0ZmJjbGN6dGU5aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xT0GqFhyNd0Wmfo6sM/giphy.gif)
+
+### Wat heb je allemaal gedaan vandaag?
 
 
         
