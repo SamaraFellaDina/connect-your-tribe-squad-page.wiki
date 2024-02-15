@@ -9,13 +9,15 @@ Welcome to the connect-your-tribe-squad-page wiki!
 * [Werklog📅](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/Werklog%F0%9F%93%85)
 
 ## Navigeer door deze Repository heen.
-* [Code]()
-* [Issues]()
+* [Code](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page)
+* [Issues](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues)
+* [Commits](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/commits/main/)
+
 * [Project board💪](https://github.com/users/SamaraFellaDina/projects/7)
 
 ## DOD
-- [ ] Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
-- [ ] Je squad page is online gepubliceerd
+- [x] Je hebt een squad page ontworpen en gemaakt met Node en de WHOIS API
+- [x] Je squad page is online gepubliceerd
 - [ ] Je hebt gewerkt volgens de verschillende fases van de development-lifecycle en je hebt je proces bijgehouden in de Wiki
 - [ ] Je hebt comments in je Node-code waarmee de code is uitgelegd
 - [ ] Je hebt comments in de EJS bestanden waarmee een _loop_ of andere _Control Flow_ is uitgelegd
