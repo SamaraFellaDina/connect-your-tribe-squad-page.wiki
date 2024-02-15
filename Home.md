@@ -12,7 +12,6 @@ Welcome to the connect-your-tribe-squad-page wiki!
 * [Code](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page)
 * [Issues](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues)
 * [Commits](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/commits/main/)
-
 * [Project board💪](https://github.com/users/SamaraFellaDina/projects/7)
 
 ## DOD
