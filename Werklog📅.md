@@ -68,8 +68,8 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 * verschillende commits gemaakt.
   * [Hier kan je alle commits zien van vandaag. Zo kan je per titel zien wat er is gedaan.](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/commits/main/?since=2024-02-15&until=2024-02-15)
 
-
-
-      
-
-
+#### issues
+Vandaag heb ik aan de volgende issues gewerkt:
+1. [Laat `<h1>` element de `<li>` elementen tellen en weergeven ](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues/7)
+2. [Zorg dat er een placeholder `<img>` wordt geplaatst](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues/5)
+3. [Squad en role data](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues/4)
