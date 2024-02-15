@@ -55,6 +55,7 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 
 ## 📅15-02-24
 ### Wat heb je allemaal gedaan vandaag?
+
 * Team canvas afgemaakt
 * Net niet gehuild
 * Code geschreven 
