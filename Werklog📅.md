@@ -55,6 +55,8 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 
 ## 📅15-02-24
 ### Wat heb je allemaal gedaan vandaag?
+* Team canvas afgemaakt
+* Net niet gehuild
 * Code geschreven 
   * In `html` heb ik gekeken naar hoe ik alle informatie uit de API kan genereren
   * In `CSS` heb ik dit gestyleerd en heb ik wat meer gedaan met grids.
