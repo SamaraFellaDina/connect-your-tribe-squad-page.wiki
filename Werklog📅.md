@@ -48,6 +48,9 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
 > Oee valentijnsdag ❤️
 
 ### Wat heb je allemaal gedaan vandaag?
+* aantekeningen gemaakt.
+* gekeken naar de code en een kleine start gemaakt.
+* Koop heeft me een artikel meegegeven over HTMl structuur
 
 
 ## 📅15-02-24
