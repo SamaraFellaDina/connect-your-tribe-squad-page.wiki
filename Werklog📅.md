@@ -64,7 +64,6 @@ Vandaag kregen wij een nieuwe opdracht. Samen met [Zainab]() eb [Ryan]() gaan we
   * In `JS` heb ik heel veel zitten pielen om bepaalde functies voor elkaar te krijgen.
     * Ik wou graag een placeholder image maken, maar dat duurde even. Hiervoor heb ik ook een [issue geschreven met documentatie](https://github.com/users/SamaraFellaDina/projects/7/views/2?pane=issue&itemId=53408192)
     * Ook wou ik een counter maken die alle vrienden telt. Dit heb ik ook gedocumenteerd in een [issue](https://github.com/users/SamaraFellaDina/projects/7/views/2?pane=issue&itemId=53408883)
-
 * verschillende commits gemaakt.
   * [Hier kan je alle commits zien van vandaag. Zo kan je per titel zien wat er is gedaan.](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/commits/main/?since=2024-02-15&until=2024-02-15)
 
