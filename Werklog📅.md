@@ -73,3 +73,15 @@ Vandaag heb ik aan de volgende issues gewerkt:
 1. [Laat `<h1>` element de `<li>` elementen tellen en weergeven ](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues/7)
 2. [Zorg dat er een placeholder `<img>` wordt geplaatst](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues/5)
 3. [Squad en role data](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues/4)
+
+### Wat wil je morgen allemaal doen?
+* Aan de wiki werken
+* Eventueel naar issues kijken 
+* Hopelijk testen op school
+
+## 📅16-02-24
+### Wat heb je allemaal gedaan vandaag?
+* Issues verwerkt
+* code gecorrigreerd
+
+#### Wiki
