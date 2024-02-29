@@ -83,4 +83,6 @@ Vandaag heb ik aan de volgende issues gewerkt:
 * Issues verwerkt
 * code gecorrigreerd
 
-#### Wiki
+# 🐌Week 2
+## 📅26-02-24
+## 📅26-02-24
