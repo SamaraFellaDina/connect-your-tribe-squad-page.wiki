@@ -9,6 +9,7 @@ Welcome to the connect-your-tribe-squad-page wiki!
 * [Werklog📅](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/Werklog%F0%9F%93%85)
 
 ## Navigeer door deze Repository heen.
+* [Hoe werkt de `server.js`?](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/1.-Analyse%F0%9F%94%8E#hoe-werkt-de-serverjs)
 * [Code](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page)
 * [Issues](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/issues)
 * [Commits](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/commits/main/)
