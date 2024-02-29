@@ -82,7 +82,26 @@ Vandaag heb ik aan de volgende issues gewerkt:
 ### Wat heb je allemaal gedaan vandaag?
 * Issues verwerkt
 * code gecorrigreerd
+* Kill your darlings opdracht gemaakt. 
+
+![image](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/assets/144009778/b2797683-bdea-4db3-b066-0c9f09daab22)
+
+
 
 # 🐌Week 2
 ## 📅26-02-24
-## 📅26-02-24
+### Wat heb je allemaal gedaan? 
+* Gekeken naar de uitleg
+* bespreken van het ontwerp
+## 📅27-02-24
+### Wat heb je allemaal gedaan vandaag?
+
+## 📅28-02-24
+### Wat heb je allemaal gedaan vandaag?
+* geconvergeerd
+* Naar de uitleg kijken van Justus over de `server.js`
+* `POST` data implenmenteren [(door Ryan)](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/commit/504f2a805e80192ab1f2cb2a86bb27581f42a00e)
+## 📅29-02-24
+### Wat heb je allemaal gedaan vandaag?
+#### Wiki
+* Ik heb de [kill your darlings opdracht](https://github.com/SamaraFellaDina/connect-your-tribe-squad-page/wiki/4.-Testen%F0%9F%A7%AA) gedocumenteerd
